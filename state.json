@@ -1,0 +1,6 @@
+{
+  "v": 2, "project": "stellwerk-sample", "writtenAt": "2026-12-01T09:30:00.000Z",
+  "expectEverySeconds": 300, "account": "sample-orchestrator",
+  "kit": { "project": 225, "current": 226 },
+  "pause": "none", "pausedBy": null, "paused": false, "cycleRunning": false
+}

@@ -1,0 +1,22 @@
+{
+  "v": 2,
+  "project": "stellwerk-sample",
+  "writtenAt": "2026-12-01T09:30:00.000Z",
+  "kit": { "project": 225, "current": 226 },
+  "repository": "eze-r/stellwerk-staging",
+  "urls": { "staging": "https://stellwerk-sample-staging.example.org", "production": null },
+  "features": [
+    {
+      "feature": 3,
+      "title": "notes can be archived",
+      "stage": "building",
+      "roadmapStage": 1,
+      "dependsOn": [],
+      "slices": [{ "slice": 1, "pullRequest": 5, "title": "feat: archive a note", "stage": "building" }],
+      "approvedAt": "2026-12-01T08:00:00Z"
+    }
+  ],
+  "defects": [
+    { "defect": 4, "title": "the list loses its order", "state": "open", "caught": "staging", "fix": null }
+  ]
+}
